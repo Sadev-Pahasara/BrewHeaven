@@ -22,7 +22,7 @@ html::-webkit-scrollbar {
     backdrop-filter: blur(10px);
     margin-top: 20px;
     border: 2px solid #7D3011;
-    border-radius: 10px;
+    border-radius: 5px;
 }
 
 .navbar ul{
